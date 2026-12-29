@@ -1,0 +1,410 @@
+[
+  {
+    "name": "@dnd-kit/accessibility",
+    "version": "3.1.1",
+    "license": "MIT",
+    "file": "@dnd-kit_accessibility@3.1.1.txt"
+  },
+  {
+    "name": "@dnd-kit/core",
+    "version": "6.3.1",
+    "license": "MIT",
+    "file": "@dnd-kit_core@6.3.1.txt"
+  },
+  {
+    "name": "@dnd-kit/modifiers",
+    "version": "9.0.0",
+    "license": "MIT",
+    "file": "@dnd-kit_modifiers@9.0.0.txt"
+  },
+  {
+    "name": "@dnd-kit/utilities",
+    "version": "3.2.2",
+    "license": "MIT",
+    "file": "@dnd-kit_utilities@3.2.2.txt"
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.71.1",
+    "license": "MIT",
+    "file": "@rollup_rollup-win32-x64-gnu@4.71.1.txt"
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.71.1",
+    "license": "MIT",
+    "file": "@rollup_rollup-win32-x64-msvc@4.71.1.txt"
+  },
+  {
+    "name": "@socket.io/component-emitter",
+    "version": "3.1.2",
+    "license": "MIT",
+    "file": "@socket.io_component-emitter@3.1.2.txt"
+  },
+  {
+    "name": "@types/cors",
+    "version": "2.8.19",
+    "license": "MIT",
+    "file": "@types_cors@2.8.19.txt"
+  },
+  {
+    "name": "@types/estree",
+    "version": "1.0.11",
+    "license": "MIT",
+    "file": "@types_estree@1.0.11.txt"
+  },
+  {
+    "name": "@types/node",
+    "version": "22.20.8",
+    "license": "MIT",
+    "file": "@types_node@22.20.8.txt"
+  },
+  {
+    "name": "@types/pg",
+    "version": "8.23.1",
+    "license": "MIT",
+    "file": "@types_pg@8.23.1.txt"
+  },
+  {
+    "name": "@types/react",
+    "version": "19.3.4",
+    "license": "MIT",
+    "file": "@types_react@19.3.4.txt"
+  },
+  {
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "file": "@types_react-dom@19.3.0.txt"
+  },
+  {
+    "name": "@types/ws",
+    "version": "8.18.2",
+    "license": "MIT",
+    "file": "@types_ws@8.18.2.txt"
+  },
+  {
+    "name": "accepts",
+    "version": "1.3.9",
+    "license": "MIT",
+    "file": "accepts@1.3.9.txt"
+  },
+  {
+    "name": "chess.js",
+    "version": "1.4.0",
+    "license": "BSD-2-Clause",
+    "file": "chess.js@1.4.0.txt"
+  },
+  {
+    "name": "cookie",
+    "version": "0.7.2",
+    "license": "MIT",
+    "file": "cookie@0.7.2.txt"
+  },
+  {
+    "name": "cors",
+    "version": "2.8.6",
+    "license": "MIT",
+    "file": "cors@2.8.6.txt"
+  },
+  {
+    "name": "csstype",
+    "version": "3.2.4",
+    "license": "MIT",
+    "file": "csstype@3.2.4.txt"
+  },
+  {
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "file": "debug@4.4.3.txt"
+  },
+  {
+    "name": "engine.io",
+    "version": "6.6.13",
+    "license": "MIT",
+    "file": "engine.io@6.6.13.txt"
+  },
+  {
+    "name": "engine.io-client",
+    "version": "6.6.9",
+    "license": "MIT",
+    "file": "engine.io-client@6.6.9.txt"
+  },
+  {
+    "name": "engine.io-parser",
+    "version": "5.2.3",
+    "license": "MIT",
+    "file": "engine.io-parser@5.2.3.txt"
+  },
+  {
+    "name": "esbuild",
+    "version": "0.28.2",
+    "license": "MIT",
+    "file": "esbuild@0.28.2.txt"
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "file": "fdir@6.5.0.txt"
+  },
+  {
+    "name": "mime-db",
+    "version": "1.52.0",
+    "license": "MIT",
+    "file": "mime-db@1.52.0.txt"
+  },
+  {
+    "name": "mime-types",
+    "version": "2.1.35",
+    "license": "MIT",
+    "file": "mime-types@2.1.35.txt"
+  },
+  {
+    "name": "mrmime",
+    "version": "2.0.1",
+    "license": "MIT",
+    "file": "mrmime@2.0.1.txt"
+  },
+  {
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "file": "ms@2.1.3.txt"
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.20",
+    "license": "MIT",
+    "file": "nanoid@3.3.20.txt"
+  },
+  {
+    "name": "negotiator",
+    "version": "0.6.5",
+    "license": "MIT",
+    "file": "negotiator@0.6.5.txt"
+  },
+  {
+    "name": "object-assign",
+    "version": "4.1.1",
+    "license": "MIT",
+    "file": "object-assign@4.1.1.txt"
+  },
+  {
+    "name": "pg",
+    "version": "8.23.1",
+    "license": "MIT",
+    "file": "pg@8.23.1.txt"
+  },
+  {
+    "name": "pg-cloudflare",
+    "version": "1.4.1",
+    "license": "MIT",
+    "file": "pg-cloudflare@1.4.1.txt"
+  },
+  {
+    "name": "pg-connection-string",
+    "version": "2.14.1",
+    "license": "MIT",
+    "file": "pg-connection-string@2.14.1.txt"
+  },
+  {
+    "name": "pg-int8",
+    "version": "1.0.1",
+    "license": "ISC",
+    "file": "pg-int8@1.0.1.txt"
+  },
+  {
+    "name": "pg-pool",
+    "version": "3.14.0",
+    "license": "MIT",
+    "file": "pg-pool@3.14.0.txt"
+  },
+  {
+    "name": "pg-protocol",
+    "version": "1.16.1",
+    "license": "MIT",
+    "file": "pg-protocol@1.16.1.txt"
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "file": "picocolors@1.1.1.txt"
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "file": "picomatch@4.0.7.txt"
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.35",
+    "license": "MIT",
+    "file": "postcss@8.5.35.txt"
+  },
+  {
+    "name": "postgres-array",
+    "version": "2.0.0",
+    "license": "MIT",
+    "file": "postgres-array@2.0.0.txt"
+  },
+  {
+    "name": "postgres-bytea",
+    "version": "1.0.1",
+    "license": "MIT",
+    "file": "postgres-bytea@1.0.1.txt"
+  },
+  {
+    "name": "postgres-date",
+    "version": "1.0.7",
+    "license": "MIT",
+    "file": "postgres-date@1.0.7.txt"
+  },
+  {
+    "name": "postgres-interval",
+    "version": "1.2.0",
+    "license": "MIT",
+    "file": "postgres-interval@1.2.0.txt"
+  },
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "file": "react@19.3.1.txt"
+  },
+  {
+    "name": "react-chessboard",
+    "version": "5.12.4",
+    "license": "MIT",
+    "file": "react-chessboard@5.12.4.txt"
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "file": "react-dom@19.3.1.txt"
+  },
+  {
+    "name": "rollup",
+    "version": "4.71.1",
+    "license": "MIT",
+    "file": "rollup@4.71.1.txt"
+  },
+  {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "file": "scheduler@0.28.0.txt"
+  },
+  {
+    "name": "socket.io",
+    "version": "4.8.4",
+    "license": "MIT",
+    "file": "socket.io@4.8.4.txt"
+  },
+  {
+    "name": "socket.io-adapter",
+    "version": "2.5.9",
+    "license": "MIT",
+    "file": "socket.io-adapter@2.5.9.txt"
+  },
+  {
+    "name": "socket.io-client",
+    "version": "4.8.4",
+    "license": "MIT",
+    "file": "socket.io-client@4.8.4.txt"
+  },
+  {
+    "name": "socket.io-parser",
+    "version": "4.2.8",
+    "license": "MIT",
+    "file": "socket.io-parser@4.2.8.txt"
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.3.0",
+    "license": "BSD-3-Clause",
+    "file": "source-map-js@1.3.0.txt"
+  },
+  {
+    "name": "split2",
+    "version": "4.2.0",
+    "license": "ISC",
+    "file": "split2@4.2.0.txt"
+  },
+  {
+    "name": "stockfish",
+    "version": "19.0.2",
+    "license": "GPL-3.0",
+    "file": "stockfish@19.0.2.txt"
+  },
+  {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "file": "tinyglobby@0.2.17.txt"
+  },
+  {
+    "name": "totalist",
+    "version": "3.0.1",
+    "license": "MIT",
+    "file": "totalist@3.0.1.txt"
+  },
+  {
+    "name": "tslib",
+    "version": "2.9.1",
+    "license": "0BSD",
+    "file": "tslib@2.9.1.txt"
+  },
+  {
+    "name": "tsx",
+    "version": "4.23.16",
+    "license": "MIT",
+    "file": "tsx@4.23.16.txt"
+  },
+  {
+    "name": "typescript",
+    "version": "5.9.3",
+    "license": "Apache-2.0",
+    "file": "typescript@5.9.3.txt"
+  },
+  {
+    "name": "undici-types",
+    "version": "6.21.0",
+    "license": "MIT",
+    "file": "undici-types@6.21.0.txt"
+  },
+  {
+    "name": "vary",
+    "version": "1.1.2",
+    "license": "MIT",
+    "file": "vary@1.1.2.txt"
+  },
+  {
+    "name": "vite",
+    "version": "7.3.8",
+    "license": "MIT",
+    "file": "vite@7.3.8.txt"
+  },
+  {
+    "name": "ws",
+    "version": "8.23.4",
+    "license": "MIT",
+    "file": "ws@8.23.4.txt"
+  },
+  {
+    "name": "xmlhttprequest-ssl",
+    "version": "2.1.3",
+    "license": "MIT",
+    "file": "xmlhttprequest-ssl@2.1.3.txt"
+  },
+  {
+    "name": "xtend",
+    "version": "4.0.2",
+    "license": "MIT",
+    "file": "xtend@4.0.2.txt"
+  }
+]

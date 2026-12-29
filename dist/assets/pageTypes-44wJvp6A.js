@@ -1,0 +1,1 @@
+import{j as e}from"./index-DHmpxWec.js";function a(s){return new URLSearchParams(location.hash.split("?")[1]??"").get(s)}function n({kicker:s,title:r,description:i}){return e.jsxs("div",{className:"page-title",children:[e.jsx("div",{className:"eyebrow section-kicker",children:s}),e.jsx("h1",{children:r}),e.jsx("p",{children:i})]})}export{n as P,a as q};
